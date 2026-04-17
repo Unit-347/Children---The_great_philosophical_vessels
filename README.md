@@ -1,4 +1,4 @@
-# Children_-_The_great_philosophical_vessels
+# Children - The great philosophical vessels
 Handicapped children, crippled by ideologies
 
 ## Intro
